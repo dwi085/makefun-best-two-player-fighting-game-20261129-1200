@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14090f;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    position: relative;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: #1a0b12;
+    image-rendering: auto;
+  }
+  #hint {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 6px;
+    text-align: center;
+    color: rgba(255, 235, 200, 0.55);
+    font-size: 12px;
+    letter-spacing: 1px;
+    pointer-events: none;
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">P1: A/D move &middot; W jump &middot; S block &middot; F punch &middot; G kick &middot; H fireball &nbsp;&nbsp;|&nbsp;&nbsp; P2: &larr;/&rarr; move &middot; &uarr; jump &middot; &darr; block &middot; K punch &middot; L kick &middot; O fireball &nbsp;&nbsp;|&nbsp;&nbsp; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
